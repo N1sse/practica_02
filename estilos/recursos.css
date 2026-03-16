@@ -1,0 +1,31 @@
+.texto{
+  padding-left: 30px;
+}
+.card_wrap{
+  padding-top: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  padding-left: 20px;
+}
+.card{
+   height: 210px;
+   width: 220px;
+   border-radius: 2rem;
+   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+   text-align: center;
+   justify-content: center;
+   padding: 30px 20px;
+   background-color: rgb(217, 217, 217);
+}
+.card_body{
+    font-size: 16px;
+    width: 300px;
+}
+.card a{
+  text-decoration: none;
+  color: rgb(173, 51, 135);
+  size: 18px;
+}
